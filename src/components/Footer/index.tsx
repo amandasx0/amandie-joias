@@ -30,8 +30,8 @@ const Footer = () => {
               Elegância em cada detalhe. Semijoias que realçam sua beleza.
             </p>
           </div>
-          <div className="border-t border-background-secondary w-60 mt-4 lg:border-t-0 ml-5 sm:ml-0 lg:mt-0">
-            <h5 className="text-xl font-semibold font-playfair text-background-secondary mt-2 lg:mt-0">
+          <div className="border-t border-background-secondary w-60 mt-6 lg:border-t-0 ml-5 sm:ml-0 lg:mt-0">
+            <h5 className="text-xl font-semibold font-playfair text-background-secondary mt-4 lg:mt-0">
               Links Rápidos
             </h5>
             <p
@@ -53,8 +53,8 @@ const Footer = () => {
               Contato
             </p>
           </div>
-          <div className="border-t border-background-secondary w-60 mt-4 ml-5 sm:ml-0 lg:border-t-0 lg:mt-0">
-            <h5 className="text-xl font-semibold font-playfair text-background-secondary mt-2 lg:mt-0">
+          <div className="border-t border-background-secondary w-60 mt-6 ml-5 sm:ml-0 lg:border-t-0 lg:mt-0">
+            <h5 className="text-xl font-semibold font-playfair text-background-secondary mt-4 lg:mt-0">
               Contato
             </h5>
             <div className="flex gap-2 items-end">
