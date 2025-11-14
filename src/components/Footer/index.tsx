@@ -90,7 +90,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="h-[1px] bg-background-secondary opacity-50 mx-4 sm:mx-0" />
-        <p className="text-center py-6 text-primary-100">© 2025 Amandiê Joias. Todos os direitos reservados.</p>
+        <p className="text-center py-6 text-primary-100 px-4 sm:px-0">© 2025 Amandiê Joias. Todos os direitos reservados.</p>
       </Layout>
     </div>
   );
