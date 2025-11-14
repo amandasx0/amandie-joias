@@ -16,7 +16,7 @@ const HeroSection = () => {
 
   return (
     <>
-      <div className="min-h-screen w-full overflow-x-hidden bg-cover bg-center flex flex-col items-center justify-center bg-[linear-gradient(rgba(255,255,255,0.75),rgba(255,255,255,0.75)),url('/assets/banner-home.jpg')]">
+      <div className="py-20 sm:min-h-screen w-full overflow-x-hidden bg-cover bg-center flex flex-col items-center justify-center bg-[linear-gradient(rgba(255,255,255,0.75),rgba(255,255,255,0.75)),url('/assets/banner-home.jpg')]">
         <Layout>
           <div className="flex flex-col items-center">
             <h1 className="title-default">Elegância em Cada Detalhe</h1>
@@ -36,9 +36,9 @@ const HeroSection = () => {
               </Button>
             </div>
 
-            <div className="absolute bottom-1 animate-bounce sm:bottom-10">
+            <div className="hidden animate-bounce absolute sm:bottom-10 sm:block">
               <div className="w-6 h-10 border-2 border-primary-400 rounded-full p-2">
-                <div className="w-1 h-3 bg-primary-400 rounded-full animate-pulse sm:ml-[1px]" />
+                <div className="w-1 h-3 bg-primary-400 rounded-full animate-pulse ml-[1px]" />
               </div>
             </div>
           </div>

@@ -26,7 +26,7 @@ const Footer = () => {
               width={128}
               height={128}
             />
-            <p className={`${variantText} ml-4 sm:ml-0`}>
+            <p className={`${variantText} px-4 sm:px-0`}>
               Elegância em cada detalhe. Semijoias que realçam sua beleza.
             </p>
           </div>

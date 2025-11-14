@@ -36,7 +36,7 @@ const ContactSection = () => {
     <div className="bg-background-primary" id="contact">
       <Layout>
         <div className="flex flex-col items-center py-24 gap-4">
-          <h2 className="title-default text-5xl">Entre em Contato</h2>
+          <h2 className="title-default text-5xl px-4 sm:px-0">Entre em Contato</h2>
           <p className="text-2xl text-font-secondary text-center mt-2 px-4 sm:px-0">
             Fique à vontade para nos contatar através de nossas redes sociais ou
             WhatsApp

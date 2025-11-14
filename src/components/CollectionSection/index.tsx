@@ -34,7 +34,7 @@ const CollectionSection = () => {
       <Layout>
         <div className="flex flex-col items-center py-24 gap-4">
           <h2 className="title-default text-5xl">Nossa Coleção</h2>
-          <p className="text-2xl text-font-secondary text-center">
+          <p className="text-2xl text-font-secondary text-center px-4 sm:px-0">
             Peças cuidadosamente selecionadas para realçar sua beleza e estilo
           </p>
 

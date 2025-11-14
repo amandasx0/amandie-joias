@@ -2,12 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* * {
-  padding: 0 5rem;
-} */
-
 html, body {
-  /* overflow-x: hidden; */
   scroll-behavior: smooth;
 }
 

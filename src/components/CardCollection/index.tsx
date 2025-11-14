@@ -30,9 +30,9 @@ const CardCollections = ({
         />
       </div>
 
-      <div className="pl-4 py-9">
+      <div className="px-2 py-9 sm:pl-4 sm:px-0">
         <h5 className="title-default text-2xl">{title}</h5>
-        <p className="text-lg text-font-secondary mt-2">{description}</p>
+        <p className="text-lg text-font-secondary mt-2 text-center">{description}</p>
       </div>
     </div>
   );
